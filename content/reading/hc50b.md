@@ -2,7 +2,7 @@
 title = "The History of Computing in 50 Books"
 +++
 
-The history of computing is one of my favorite subjects, and I've been reading about it almost as long as I've been using computers. I recently put together a list of 50 of the best books I've read on the subject, to accompany a talk ([slides](/hc50b.pdf)) I gave at [my local library](https://www.brunswicklibrary.org).
+The history of computing is one of my favorite subjects, and I've been reading about it almost as long as I've been using computers. I recently put together a list of 50 of the best books I've read on the subject, to accompany a talk ([slides](/reading/hc50b.pdf)) I gave at [my local library](https://www.brunswicklibrary.org).
 
 | Author(s) | Title |
 | --- | --- |
