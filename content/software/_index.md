@@ -18,7 +18,7 @@ src = "img/software/dressdiscover.png"
 
 * Dive Into Schema.org: exploring uses of schema.org types across the web
 * [DressDiscover](https://www.ardenkirkland.com/work/portfolio/dressdiscover/): visual workflow for cataloging cultural heritage objects
-* KOS Kit: a toolkit for working with Knowledge Organization Systems (KOSs) such as the UNESCO Thesaurus, the HASSET Thesaurus, and other systems defined in SKOS
+* KOS Kit: tools for working with Knowledge Organization Systems (KOSs) such as the UNESCO Thesaurus, the HASSET Thesaurus, and other systems defined in SKOS
 * [Graphs2go](https://github.com/graphs2go): transform data from a variety of sources into knowledge graphs in Cypher and RDF
 * [Paradicms](https://paradicms.github.io/): Linked Data-powered Collections Management System for archives, libraries, museums, and individuals
 * [SearchSci](/software/searchsci): a web-based research experiment investigating the effects of cognitive bias on our consumption of information online
